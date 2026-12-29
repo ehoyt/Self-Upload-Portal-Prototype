@@ -1,0 +1,204 @@
+{
+  "preserves": [
+    {
+      "key": "preserve_name",
+      "label": "Preserve Name",
+      "required": true
+    },
+    {
+      "key": "preserve_type",
+      "label": "Preserve Type",
+      "required": true
+    },
+    {
+      "key": "description",
+      "label": "Preserve Description",
+      "required": true
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "required": true
+    },
+    {
+      "key": "maintainer",
+      "label": "Maintainer",
+      "required": true
+    },
+    {
+      "key": "dog_allowed",
+      "label": "Dog Allowed",
+      "required": false
+    },
+    {
+      "key": "water_access",
+      "label": "Watter Access",
+      "required": false
+    }
+  ],
+  "trails": [
+    {
+      "key": "trail_name",
+      "label": "Trail Name",
+      "required": true
+    },
+    {
+      "key": "activity",
+      "label": "Activity",
+      "required": true
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "required": false
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "required": false
+    },
+    {
+      "key": "trail_type",
+      "label": "Trail Type",
+      "required": false
+    },
+    {
+      "key": "road_segm",
+      "label": "Road Segment",
+      "required": false
+    },
+    {
+      "key": "description",
+      "label": "Trail Description",
+      "required": false
+    },
+    {
+      "key": "surface",
+      "label": "Trail Surface",
+      "required": false
+    },
+    {
+      "key": "min_width",
+      "label": "Minimum Width",
+      "required": false
+    },
+    {
+      "key": "allowed_acts",
+      "label": "Allowed Activities",
+      "required": false
+    },
+    {
+      "key": "prohibited_acts",
+      "label": "Prohibited Activities",
+      "required": false
+    }
+  ],
+  "trailheads": [
+    {
+      "key": "category",
+      "label": "Category",
+      "required": true
+    },
+    {
+      "key": "preserve_name",
+      "label": "Preserve Name",
+      "required": false
+    }
+  ],
+  "POIs": [
+    {
+      "key": "POI_name",
+      "label": "POI Name",
+      "required": false
+    },
+    {
+      "key": "POI_type",
+      "label": "POI Type",
+      "required": true
+    }
+  ],
+  "parking_lots": [
+    {
+      "key": "preserve_name",
+      "label": "Preserve Name",
+      "required": true
+    },
+    {
+      "key": "parking_surface",
+      "label": "Parking Surface",
+      "required": false
+    },
+    {
+      "key": "parking_spots",
+      "label": "Parking Spots",
+      "required": false
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "required": false
+    },
+    {
+      "key": "bathroom",
+      "label": "Bathroom",
+      "required": false
+    },
+    {
+      "key": "accessible",
+      "label": "Accessible",
+      "required": false
+    },
+    {
+      "key": "bike_racks",
+      "label": "Bike Racks",
+      "required": false
+    },
+    {
+      "key": "transit_accessible",
+      "label": "Transit Accessible",
+      "required": false
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "required": false
+    }
+  ],
+  "boardwalks": [
+    {
+      "key": "boardwalk_name",
+      "label": "Boardwalk Name",
+      "required": false
+    },
+    {
+      "key": "preserve_name",
+      "label": "Preserve Name",
+      "required": false
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "required": false
+    },
+    {
+      "key": "surface",
+      "label": "Surface",
+      "required": false
+    },
+    {
+      "key": "width",
+      "label": "Width",
+      "required": false
+    },
+    {
+      "key": "year_built",
+      "label": "Year Built",
+      "required": false
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "required": false
+    }
+  ]
+}

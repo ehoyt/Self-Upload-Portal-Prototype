@@ -1,0 +1,337 @@
+{
+  "preserves": [
+    {
+      "field": "preserve_name",
+      "type": "text",
+      "required": true,
+      "maxLength": 35
+    },
+    {
+      "field": "preserve_type",
+      "type": "text",
+      "required": true,
+      "choices": [
+        "Owned",
+        "State Transfer",
+        "Conservation Easement"
+      ]
+    },
+    {
+      "field": "description",
+      "type": "text",
+      "required": true,
+      "maxLength": 1000
+    },
+    {
+      "field": "owner",
+      "type": "text",
+      "required": true,
+      "maxLength": 40
+    },
+    {
+      "field": "maintainer",
+      "type": "text",
+      "required": true,
+      "maxLength": 40
+    },
+    {
+      "field": "dog_allowed",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "field": "water_access",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "No",
+        "Yes"
+      ]
+    }
+  ],
+  "trails": [
+    {
+      "field": "trail_name",
+      "type": "text",
+      "required": true,
+      "maxLength": 35
+    },
+    {
+      "field": "activity",
+      "type": "text",
+      "required": true,
+      "fallback": "Multi-Use",
+      "choices": [
+        "Multi-Use",
+        "Walking",
+        "Hiking",
+        "Biking",
+        "Mountain-Biking"
+      ]
+    },
+    {
+      "field": "status",
+      "type": "text",
+      "required": false,
+      "fallback": "Active",
+      "choices": [
+        "Active",
+        "Planned",
+        "Closed"
+      ]
+    },
+    {
+      "field": "direction",
+      "type": "text",
+      "required": false,
+      "fallback": "Both Directions",
+      "choices": [
+        "Both Directions",
+        "Downhill Only",
+        "Uphill Only"
+      ]
+    },
+    {
+      "field": "trail_type",
+      "type": "text",
+      "required": false,
+      "fallback": "Out-and-Back",
+      "choices": [
+        "Out-and-Back",
+        "Loop",
+        "Connector"
+      ]
+    },
+    {
+      "field": "road_segm",
+      "type": "text",
+      "required": false,
+      "fallback": "No",
+      "choices": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "field": "description",
+      "type": "text",
+      "required": false,
+      "maxLength": 550
+    },
+    {
+      "field": "surface",
+      "type": "text",
+      "required": false,
+      "fallback": "Unknown",
+      "choices": [
+        "Natural Surface",
+        "Gravel",
+        "Paved",
+        "Mowed Path",
+        "Sand",
+        "Packed Dirt",
+        "Other",
+        "Unknown"
+      ]
+    },
+    {
+      "field": "min_width",
+      "type": "number",
+      "required": false
+    },
+    {
+      "field": "allowed_acts",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Hiking",
+        "Cycling",
+        "Skiing",
+        "Handicap"
+      ]
+    },
+    {
+      "field": "prohibited_acts",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Snowmobile",
+        "ATV",
+        "Biking"
+      ]
+    }
+  ],
+  "trailheads": [
+    {
+      "field": "category",
+      "type": "text",
+      "required": true,
+      "fallback": "Start",
+      "choices": [
+        "Start",
+        "Kiosk"
+      ]
+    },
+    {
+      "field": "preserve_name",
+      "type": "text",
+      "required": false,
+      "maxLength": 35
+    }
+  ],
+  "POIs": [
+    {
+      "field": "POI_name",
+      "type": "text",
+      "required": false,
+      "maxLength": 35
+    },
+    {
+      "field": "POI_type",
+      "type": "text",
+      "required": true,
+      "choices": [
+        "Scenic Outlook",
+        "Water Feature",
+        "Historic Feature",
+        "Natural Feature",
+        "Seating",
+        "Covered Area",
+        "Geology Station",
+        "Interpretive Panel",
+        "Other"
+      ]
+    }
+  ],
+  "parking_lots": [
+    {
+      "field": "preserve_name",
+      "type": "text",
+      "required": true,
+      "maxLength": 35
+    },
+    {
+      "field": "parking_surface",
+      "type": "text",
+      "required": false,
+      "maxLength": 25,
+      "choices": ["Dirt", "Gravel", "Grass", "Off street parking", "Asphalt", "Concrete"]
+    },
+    {
+      "field": "parking_spots",
+      "type": "number",
+      "required": false
+    },
+    {
+      "field": "address",
+      "type": "text",
+      "required": false,
+      "maxLength": 254
+    },
+    {
+      "field": "bathroom",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "field": "accessible",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Available",
+        "Unavailable"
+      ]
+    },
+    {
+      "field": "bike_racks",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "field": "transit_accessible",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "field": "notes",
+      "type": "text",
+      "required": false,
+      "maxLength": 550
+    }
+  ],
+  "boardwalks": [
+    {
+      "field": "boardwalk_name",
+      "type": "text",
+      "required": false,
+      "maxLength": 35,
+      "fallback": null
+    },
+    {
+      "field": "preserve_name",
+      "type": "text",
+      "required": false,
+      "maxLength": 35,
+      "fallback": null
+    },
+    {
+      "field": "status",
+      "type": "text",
+      "required": false,
+      "fallback": "Open",
+      "choices": [
+        "Open",
+        "Closed",
+        "Under Construction",
+        "Planned"
+      ]
+    },
+    {
+      "field": "surface",
+      "type": "text",
+      "required": false,
+      "choices": [
+        "Wood",
+        "Composite",
+        "Concrete",
+        "Metal",
+        "Other"
+      ]
+    },
+    {
+      "field": "width",
+      "type": "number",
+      "required": false,
+      "fallback": null
+    },
+    {
+      "field": "year_built",
+      "type": "number",
+      "required": false,
+      "fallback": null
+    },
+    {
+      "field": "notes",
+      "type": "text",
+      "required": false,
+      "maxLength": 550,
+      "fallback": null
+    }
+  ]
+}
